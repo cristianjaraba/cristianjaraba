@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Cristian 👋</h1>
 
 <p align="center">
-  <b>Trainee Software Developer (IHK)</b> at Developer Akademie · Berlin<br>
+  <b>Trainee Software Developer (IHK)</b> at <a href="https://developerakademie.com/bildungsangebote/umschulungen/" target="_blank"> Developer Akademie</a> · Berlin<br>
   Frontend with Angular & TypeScript · looking for an internship from <b>09/2027</b>
 </p>
 
